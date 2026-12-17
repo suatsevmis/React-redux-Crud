@@ -48,11 +48,10 @@ Uygulamanın kalbi src/redux klasörü altında yer alan iki ana dilimden (slice
    * searchDataFunc: Arama kutusuna girilen metni keyword state'ine kaydeder.
 3. *modalSlice.js:* Ekleme ve güncelleme işlemlerinde kullanılan açılır pencerenin (Modal) görünürlük durumunu (true/false) modalFunc aksiyonu ile kontrol eder.
 
----
-
+  
 ## 📁 Proje Klasör Yapısı
+``` text
 
-text
 React-Reduxproject/
 ├── public/                 # Statik dosyalar
 ├── src/
@@ -74,7 +73,4 @@ React-Reduxproject/
 │   └── main.jsx            # React uygulamasının DOM'a bağlandığı giriş noktası
 ├── package.json            # Proje bağımlılıkları ve script'ler
 └── vite.config.js          # Vite derleyici yapılandırması
-
-
----
-
+``` 
